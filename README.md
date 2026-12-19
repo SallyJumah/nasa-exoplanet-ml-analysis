@@ -106,11 +106,13 @@ GridSearchCV was used to optimize selected models and compare their performance 
 ## How to Run
 
 1. Download or clone this repository.
-2. Extract the downloaded files if necessary.
-3. Open Jupyter Notebook.
-4. Navigate to the project folder.
-5. Open `nasa_exoplanet_machine_learning.ipynb`.
-6. Run the notebook cells sequentially.
+2. Open JupyterLite.
+3. Upload both project files to JupyterLite:
+   - `nasa_exoplanet_machine_learning.ipynb`
+   - `nasa_exoplanets.csv`
+4. Open `nasa_exoplanet_machine_learning.ipynb`.
+5. Make sure the CSV file is in the same working directory as the notebook.
+6. Run the notebook cells sequentially..
 
 Make sure the required Python libraries are installed before running the notebook.
 
