@@ -1,62 +1,55 @@
 # NASA Exoplanet Data Analysis & Machine Learning
 
-## Overview
+A data science and machine learning project using real-world data from the **NASA Exoplanet Archive**. The project explores exoplanet characteristics through data cleaning, exploratory data analysis, visualization, and predictive modeling.
 
-This project explores NASA's exoplanet dataset using Data Science and Machine Learning techniques. The goal is to analyze planetary characteristics, discover patterns in the data, and build predictive models for exoplanet discovery methods and planetary temperatures.
-
-The project covers the complete machine learning workflow, from raw data preprocessing to model training, evaluation, and hyperparameter optimization.
+Two machine learning tasks were developed: predicting exoplanet discovery methods and estimating planetary equilibrium temperatures.
 
 ## Project Objectives
 
-Two Machine Learning problems were developed:
+The project focuses on two predictive tasks:
 
-**1. Classification – Exoplanet Discovery Method**
+**1. Classification – Discovery Method Prediction**
 
 Predict whether an exoplanet was discovered using:
+
 - Transit
 - Radial Velocity
-
-Five classification algorithms were implemented and compared.
 
 **2. Regression – Planetary Temperature Prediction**
 
 Predict the equilibrium temperature (`pl_eqt`) of exoplanets using planetary and stellar characteristics.
 
-Five regression algorithms were implemented and evaluated.
-
 ## Technologies & Libraries
 
-- Python
-- Jupyter Notebook
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
+- **Language:** Python
+- **Environment:** Jupyter Notebook
+- **Data Processing:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn
 
 ## Project Workflow
 
 ### 1. Data Cleaning & Preprocessing
-- Dataset exploration and statistical analysis
-- Duplicate detection and removal
-- Missing value treatment
-- Outlier detection and handling
-- Winsorization
-- Feature engineering
-- Categorical encoding
-- Irrelevant feature removal
-- Min-Max scaling
+
+- Dataset exploration and statistical analysis.
+- Duplicate detection and removal.
+- Missing value treatment using median and mode imputation.
+- Outlier detection using the IQR method.
+- Comparison of Z-score deletion and Winsorization.
+- Feature engineering and categorical encoding.
+- Feature selection and Min-Max scaling.
 
 ### 2. Exploratory Data Analysis (EDA)
-- Discovery method distribution
-- Categorical feature comparisons
-- Planet temperature distribution analysis
-- Planet radius comparisons
-- Correlation heatmap
+
+- Analysis of exoplanet discovery methods.
+- Comparison of planetary characteristics.
+- Planetary temperature distribution analysis.
+- Correlation analysis and heatmap visualization.
+- Distribution analysis using histograms, boxplots, violin plots, and other visualizations.
 
 ### 3. Classification Models
 
-Five algorithms were trained and compared:
+Five classification algorithms were implemented and compared:
 
 - Logistic Regression
 - K-Nearest Neighbors (KNN)
@@ -64,13 +57,13 @@ Five algorithms were trained and compared:
 - Random Forest
 - Gradient Boosting
 
-**Best Performing Model:** Gradient Boosting
+**Best Model: Gradient Boosting**
 
-Reported accuracy: **97.1%**
+- Accuracy: **97.1%**
 
 ### 4. Regression Models
 
-Five algorithms were trained and compared:
+Five regression algorithms were implemented and compared:
 
 - Linear Regression
 - K-Nearest Neighbors (KNN)
@@ -78,29 +71,62 @@ Five algorithms were trained and compared:
 - Random Forest
 - Gradient Boosting
 
-**Best Performing Model:** Random Forest
+**Best Model: Random Forest**
 
-Reported R² after hyperparameter tuning: **0.927**
+- R² Score after hyperparameter tuning: **0.927**
 
-### 5. Model Evaluation & Optimization
+### 5. Model Evaluation & Hyperparameter Tuning
 
-- Accuracy, Precision, Recall and F1-score
+Classification models were evaluated using:
+
+- Accuracy
+- Precision
+- Recall
+- F1-score
 - Confusion Matrix
+
+Regression models were evaluated using:
+
 - Mean Squared Error (MSE)
 - Root Mean Squared Error (RMSE)
 - Mean Absolute Error (MAE)
 - R² Score
 - Explained Variance
-- GridSearchCV for hyperparameter tuning
 
-## Key Outcomes
+GridSearchCV was used to optimize selected models and compare their performance before and after tuning.
 
-- Developed classification and regression models using real-world astronomical data.
-- Identified patterns between planetary characteristics and discovery methods.
-- Compared multiple machine learning algorithms.
-- Applied hyperparameter tuning to improve model performance.
-- Practiced the end-to-end data science workflow.
+## Key Results
 
-## Project Type
+- Achieved **97.1% classification accuracy** using Gradient Boosting.
+- Achieved an **R² score of 0.927** using the tuned Random Forest regression model.
+- Compared five classification and five regression algorithms.
+- Applied data preprocessing, feature engineering, and hyperparameter optimization.
+- Completed an end-to-end machine learning workflow using astronomical data.
 
-Academic Data Science & Machine Learning Project – DSAI 2201, Fall 2026.
+## How to Run
+
+1. Download or clone this repository.
+2. Extract the downloaded files if necessary.
+3. Open Jupyter Notebook.
+4. Navigate to the project folder.
+5. Open `nasa_exoplanet_machine_learning.ipynb`.
+6. Run the notebook cells sequentially.
+
+Make sure the required Python libraries are installed before running the notebook.
+
+## Repository Contents
+
+- `nasa_exoplanet_machine_learning.ipynb` – Data cleaning, visualization, model development, evaluation, and tuning.
+- `nasa_exoplanets.csv` – Exoplanet dataset used in the analysis.
+
+## Dataset Source
+
+Data obtained from the **NASA Exoplanet Archive – Planetary Systems Composite Parameters**.
+
+https://exoplanetarchive.ipac.caltech.edu/
+
+## Project Information
+
+**Academic Data Science & Machine Learning Project – DSAI 2201, Fall 2026**
+
+**Developed by Sally Jumah**
